@@ -122,7 +122,7 @@ export const pages = [
       eyebrow: "Herzlich Willkommen auf den Internetseiten der",
       headline: ZUNFT_NAME,
       quote: NARRENRUF,
-      image: localAsset("/placeholders/hero.png", "Wasenmoosgeister im Nebel über dem Moor (Platzhalter)"),
+      image: localAsset("/images/hero-wasenmoos.jpg", "Kahle Bäume im Nebel am Wasenmoos"),
       buttons: [
         block("button", { label: "Fasnet 2026/27", link: storyLink("fasnet-2026-27"), variant: "accent" }),
         block("button", { label: "Unsere Geschichte", link: storyLink("geschichte"), variant: "secondary" }),
