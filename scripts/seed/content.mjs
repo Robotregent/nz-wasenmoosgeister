@@ -89,7 +89,7 @@ export const config = {
   content: block("config", {
     site_name: "NZ Wasenmoosgeister Höll e.V.",
     site_claim: NARRENRUF,
-    logo: emptyAsset(),
+    logo: localAsset("/images/logo-wasenmoosgeister.png", "Logo der NZ Wasenmoosgeister Höll"),
     nav: [
       block("nav_item", { hidden: false, label: "Startseite", link: storyLink("home") }),
       block("nav_item", { hidden: false, label: "Fasnet 2026/27", link: storyLink("fasnet-2026-27") }),
@@ -122,7 +122,7 @@ export const pages = [
       eyebrow: "Herzlich Willkommen auf den Internetseiten der",
       headline: ZUNFT_NAME,
       quote: NARRENRUF,
-      image: localAsset("/placeholders/hero.png", "Wasenmoosgeister im Nebel über dem Moor (Platzhalter)"),
+      image: localAsset("/images/hero-wasenmoos-figuren.jpg", "Wasenmoosgeist mit Stock im nebligen Wasenmoos"),
       buttons: [
         block("button", { label: "Fasnet 2026/27", link: storyLink("fasnet-2026-27"), variant: "accent" }),
         block("button", { label: "Unsere Geschichte", link: storyLink("geschichte"), variant: "secondary" }),

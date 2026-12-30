@@ -4,7 +4,7 @@ import { StoryblokBlock } from "./index";
 import { imageUrl } from "../lib/helpers";
 
 const { block, editable } = Astro.props;
-const src = imageUrl(block.image, 2000) || "/placeholders/hero.svg";
+const src = imageUrl(block.image, 2000) || "/images/hero-wasenmoos-figuren.jpg";
 ---
 
 <section {...editable} class="relative isolate overflow-hidden bg-moss-900 text-linen">
@@ -14,9 +14,14 @@ const src = imageUrl(block.image, 2000) || "/placeholders/hero.svg";
     width="1600"
     height="900"
     fetchpriority="high"
-    class="absolute inset-0 -z-10 h-full w-full object-cover opacity-70"
+    class="absolute inset-0 -z-10 h-full w-full object-cover object-[90%_50%] lg:object-center"
   />
-  <div aria-hidden="true" class="absolute inset-0 -z-10 bg-gradient-to-t from-peat/90 via-peat/50 to-moss-900/30"></div>
+  {/* Der Farbverlauf steckt im Bild selbst, damit die Figuren ihre Originalfarben behalten.
+      Hier nur ein leichter Schleier für schmale Bildschirme, wo der Text über den Figuren liegt. */}
+  <div
+    aria-hidden="true"
+    class="absolute inset-0 -z-10 bg-gradient-to-t from-peat/85 via-peat/60 to-transparent lg:hidden"
+  ></div>
 
   <div class="container-page flex min-h-[70svh] flex-col justify-end py-16 sm:min-h-[75svh] sm:py-24">
     {block.eyebrow && <p class="text-sm font-medium tracking-wide text-moss-100 uppercase sm:text-base">{block.eyebrow}</p>}
