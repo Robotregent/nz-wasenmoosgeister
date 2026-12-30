@@ -177,7 +177,7 @@ export const pages = [
   page("Geschichte", "geschichte", "Die Geschichte des Wasenmoosgeistes – von der Sage der Torfstecher zur Fasnetfigur.", [
     block("page_header", { title: "Geschichte", intro: "Die Geschichte des Wasenmoosgeistes" }),
     block("image_text", {
-      image: localAsset("/placeholders/moor.png", "Nebel über dem Wasenmoos (Platzhalter)"),
+      image: localAsset("/images/geschichte-moor.jpg", "Raureif an den Bäumen am Wasenmoos"),
       image_position: "right",
       text: doc(
         h(2, "Das Wasenmoos"),
@@ -185,7 +185,7 @@ export const pages = [
       ),
     }),
     block("image_text", {
-      image: localAsset("/placeholders/haes.png", "Häs des Wasenmoosgeistes (Platzhalter)"),
+      image: localAsset("/images/geschichte-wasenmoosgeister.jpg", "Wasenmoosgeister im Häs an einer Birke am Moor"),
       image_position: "left",
       text: doc(
         h(2, "Vom Geist zur Fasnetfigur"),
