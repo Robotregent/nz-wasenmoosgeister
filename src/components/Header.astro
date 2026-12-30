@@ -11,19 +11,13 @@ const { config, currentPath, availablePages } = Astro.props;
 const nav = navItems(config.nav, availablePages);
 const normalize = (p: string) => p.replace(/\/+$/, "") || "/";
 const isActive = (href: string) => normalize(href) === normalize(currentPath);
-const logo = config.logo?.filename;
+const logo = config.logo?.filename || "/images/logo-wasenmoosgeister.png";
 ---
 
 <header class="sticky top-0 z-40 border-b border-bark-200/60 bg-linen/90 backdrop-blur supports-[backdrop-filter]:bg-linen/75">
   <div class="container-page flex h-16 items-center justify-between gap-4 lg:h-20">
     <a href="/" class="flex min-w-0 items-center gap-3" aria-label={`${config.site_name} – Startseite`}>
-      {
-        logo ? (
-          <img src={logo} alt="" width="48" height="48" class="size-10 shrink-0 object-contain lg:size-12" />
-        ) : (
-          <img src="/logo.svg" alt="" width="48" height="48" class="size-10 shrink-0 lg:size-12" />
-        )
-      }
+      <img src={logo} alt="" width="430" height="378" class="h-12 w-auto shrink-0 object-contain lg:h-16" />
       <span class="truncate font-serif text-lg leading-tight font-semibold text-bark-900 lg:text-xl">
         {config.site_name}
       </span>

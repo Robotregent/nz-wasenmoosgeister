@@ -89,7 +89,7 @@ export const config = {
   content: block("config", {
     site_name: "NZ Wasenmoosgeister Höll e.V.",
     site_claim: NARRENRUF,
-    logo: emptyAsset(),
+    logo: localAsset("/images/logo-wasenmoosgeister.png", "Logo der NZ Wasenmoosgeister Höll"),
     nav: [
       block("nav_item", { hidden: false, label: "Startseite", link: storyLink("home") }),
       block("nav_item", { hidden: false, label: "Fasnet 2026/27", link: storyLink("fasnet-2026-27") }),
