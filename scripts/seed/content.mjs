@@ -135,7 +135,7 @@ export const pages = [
           title: "Geschichte",
           text: "Wie aus der Sage der Torfstecher im Wasenmoos 1993 eine Fasnetfigur wurde.",
           link: storyLink("geschichte"),
-          image: localAsset("/placeholders/moor.png", "Moorlandschaft (Platzhalter)"),
+          image: localAsset("/images/geschichte-moor.jpg", "Raureif an den Bäumen am Wasenmoos"),
         }),
         block("teaser", {
           title: "Fasnet 2026/27",
@@ -147,7 +147,7 @@ export const pages = [
           title: "Mitglied werden",
           text: "Spaß an der Fasnet – mit der ganzen Familie. Wir freuen uns auf dich!",
           link: storyLink("mitglied-werden"),
-          image: localAsset("/placeholders/haes.png", "Häs der Wasenmoosgeister (Platzhalter)"),
+          image: localAsset("/images/geschichte-wasenmoosgeister.jpg", "Wasenmoosgeister im Häs an einer Birke am Moor"),
         }),
       ],
     }),
