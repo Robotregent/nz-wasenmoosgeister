@@ -142,7 +142,7 @@ export const pages = [
           title: "Fasnet 2026/27",
           text: "Alle Termine der kommenden Fasnet – mit Infos und Downloads.",
           link: storyLink("fasnet-2026-27"),
-          image: localAsset("/placeholders/fasnet.png", "Narren beim Umzug (Platzhalter)"),
+          image: localAsset("/images/fasnet-wasenmoosgeist-rauch.jpg", "Maske eines Wasenmoosgeists im Rauch"),
         }),
         block("teaser", {
           title: "Mitglied werden",
