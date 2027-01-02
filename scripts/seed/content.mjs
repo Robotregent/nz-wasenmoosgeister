@@ -75,7 +75,8 @@ const storyLink = (slug) => ({ id: slug, url: "", linktype: "story", fieldtype: 
 const email = (address) => ({ id: "", email: address, linktype: "email", fieldtype: "multilink", url: "", cached_url: "" });
 
 const emptyAsset = () => ({ id: null, alt: "", name: "", focus: "", title: "", filename: "", fieldtype: "asset" });
-const localAsset = (filename, alt) => ({ ...emptyAsset(), filename, alt, title: alt });
+// Kein Titel: ImageText zeigt den Asset-Titel als Bildunterschrift an.
+const localAsset = (filename, alt, title = "") => ({ ...emptyAsset(), filename, alt, title });
 
 const ZUNFT_NAME = "Narrenzunft Wasenmoosgeister Höll e.V.";
 const MAIL = "info@nz-wasenmoosgeister-hoell.de";
